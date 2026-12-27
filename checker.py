@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """AWS security & cost checker.
 
 Scans an AWS account for common security risks and wasted spend:
